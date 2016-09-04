@@ -21,6 +21,8 @@ if (dynamic.IsValid)
 
 Each initialised Dynamic instance requires at least two [Handles](http://sourcemod.net/new-api/handles/Handle). One for a [StringMap](http://sourcemod.net/new-api/adt_trie/StringMap) for membername lookups and another for an [ArrayList](http://sourcemod.net/new-api/adt_array/ArrayList) where your data is stored. As such, it's important to dispose every Dynamic instance when your done with it to free these Handles.
 
-`dynamic.Dispose();`
+```
+dynamic.Dispose();
+```
 
 Failure to dispose of your Dynamic instances can result in instance leaks that may decrease server performance or cause Sourcemod to unload Dynamic for having to many open Handles.
