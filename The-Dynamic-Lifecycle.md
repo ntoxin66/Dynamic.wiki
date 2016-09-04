@@ -1,0 +1,1 @@
+It's important under have a basic understanding of how Dynamic works to ensure you are being 
