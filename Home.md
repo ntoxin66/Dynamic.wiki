@@ -1,6 +1,6 @@
 Dynamic is a [Sourcemod](http://www.sourcemod.net/) plugin which enables third party plugins to access dynamic structures in Sourcemod through an extendable API using [methodmaps](https://wiki.alliedmods.net/SourcePawn_Transitional_Syntax#Methodmaps).
 
-With the help of Dynamic you can create simple to use dynamic structures and look and feel like classes.
+With the help of Dynamic you can create simple to use dynamic structures that look and feel like classes.
 
 ### The Basics
 * [[1.0.0] The Dynamic Lifecycle](https://github.com/ntoxin66/Dynamic/wiki/%5B1.0.0%5D-The-Dynamic-Lifecycle)
