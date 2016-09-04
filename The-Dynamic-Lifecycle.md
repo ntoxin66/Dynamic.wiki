@@ -1,1 +1,1 @@
-It's important under have a basic understanding of how Dynamic works to ensure you are being 
+At it's deepest level, Dynamic is an [ArrayList](http://sourcemod.net/new-api/adt_array/ArrayList). Each cell in the ArrayList is a Dynamic object instance.
