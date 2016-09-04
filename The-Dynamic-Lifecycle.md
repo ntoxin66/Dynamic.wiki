@@ -6,6 +6,6 @@ When we initialise a Dynamic instance as above, the dynamic variable represents 
 
 `PrintToChatAll("> dynamic=%d", dynamic);`
 
-Each Dynamic instance requires at least two [Handles](http://sourcemod.net/new-api/handles/Handle). As such, when you're finished with each Dynamic instance it's important to Dispose of each Dynamic instance you create when you no longer require it.
+Each Dynamic instance requires at least two [Handles](http://sourcemod.net/new-api/handles/Handle). As such, when you're finished with each Dynamic instance it's important to Dispose them when they are no longer required.
 
 `dynamic.Dispose();`
