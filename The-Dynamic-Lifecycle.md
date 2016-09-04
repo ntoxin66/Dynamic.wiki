@@ -6,6 +6,8 @@ When we initialise a Dynamic instance as above, the dynamic variable represents 
 
 `PrintToChatAll("> dynamic=%d", dynamic);`
 
+To check if a Dynamic instance is valid (not disposed) you can use the IsValid property.
+
 Each initialised Dynamic instance requires at least two [Handles](http://sourcemod.net/new-api/handles/Handle). As such, it's important to dispose every Dynamic instance when your done with it.
 
 `dynamic.Dispose();`
