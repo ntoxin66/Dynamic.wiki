@@ -18,7 +18,7 @@ Because `MyPluginPlayerInfo` inherits `Dynamic`, it's initialiser needs to creat
 	}
 ```
 
-When we create properties we can now use Dynamic to get and store each property we create. We no longer have to write or maintain a list of global arrays to store our data.
+When creating properties we use the inherited Dynamic instance to access their values for the getters and setters.
 
 ```
 	property int Points
@@ -57,3 +57,16 @@ When we create properties we can now use Dynamic to get and store each property 
 		}
 	}
 ```
+
+We now have a fully functional dynamic methodmap that can be used like so.
+
+```
+public void OnClientConnected(int client)
+{
+	MyPluginPlayerInfo playerinfo = MyPluginPlayerInfo();
+	playerinfo.Points = 2217;
+	playerinfo.KDR = 2.69;
+	playerinfo.Rank = 1;
+}
+```
+
