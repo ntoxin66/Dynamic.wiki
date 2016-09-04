@@ -8,22 +8,17 @@ methodmap MyPluginPlayerInfo < Dynamic
 }
 ```
 
-Lets go ahead and create an initialiser.
+Because `MyPluginPlayerInfo` inherits `Dynamic`, it's initialiser needs to create an actual `Dynamic` instance and return this as the pointer. This means the inherited properties and functions from `Dynamic` are accessible via `MyPluginPlayerInfo` instances.
 
 ```
-methodmap MyPluginPlayerInfo < Dynamic
-{
 	public MyPluginPlayerInfo()
 	{
 		Dynamic playerinfo = Dynamic();
 		return view_as<MyPluginPlayerInfo>(playerinfo);
 	}
-}
 ```
 
-Because `MyPluginPlayerInfo` inherits `Dynamic`, it's initialiser needs to create an actual `Dynamic` instance and return this as the pointer. This means the inherited properties and functions from `Dynamic` are accessible via `MyPluginPlayerInfo` instances.
-
-Now that our `MyPluginPlayerInfo` methodmap is all wired up with Dynamic we can set some properties.
+When we create properties we can now use Dynamic to get and store each property we create. We no longer have to write or maintain a list of global arrays to store our data.
 
 ```
 	property int Points
