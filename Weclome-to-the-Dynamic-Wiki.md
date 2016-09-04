@@ -1,0 +1,1 @@
+Thanks for having a gander at Dynamic for Sourcemod 1.8+
