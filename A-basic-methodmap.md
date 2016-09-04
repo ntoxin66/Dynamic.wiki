@@ -70,3 +70,4 @@ public void OnClientConnected(int client)
 }
 ```
 
+[The Full Example](https://github.com/ntoxin66/Dynamic/blob/master/scripting/dynamic/examples/wiki_resources/a_basic_methodmap.sp)
