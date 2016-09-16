@@ -6,6 +6,7 @@ With the help of Dynamic you can create simple to use dynamic structures that lo
 * [[1.0.0] The Dynamic Lifecycle](https://github.com/ntoxin66/Dynamic/wiki/%5B1.0.0%5D-The-Dynamic-Lifecycle)
 * [[1.0.1] Accessing Members](https://github.com/ntoxin66/Dynamic/wiki/%5B1.0.1%5D-Accessing-Members)
 * [[1.0.2] Type Conversion](https://github.com/ntoxin66/Dynamic/wiki/%5B1.0.2%5D-Type-Conversion)
+* [[1.0.3] Sharing Dynamic objects with multiple plugins](https://github.com/ntoxin66/Dynamic/wiki/%5B1.0.3%5D-Sharing-Dynamic-objects-with-multiple-plugins)
 
 ### Dynamic Structures
 * [[2.0.0] A Basic Methodmap](https://github.com/ntoxin66/Dynamic/wiki/%5B2.0.0%5D-A-basic-methodmap)
