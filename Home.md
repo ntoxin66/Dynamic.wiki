@@ -4,10 +4,6 @@ Dynamic allows developers to use truly dynamic data structures in SourcePawn. Th
 
 You can then extend and inherit Dynamic Methodmaps to build complex namespaces. Namespaces simplify the sharing of complex structures which third party plugins can easily access with a minimal amount of code.
 
-Dynamic is a [Sourcemod](http://www.sourcemod.net/) plugin which enables third party plugins to access dynamic structures in Sourcemod through an extendable API using [methodmaps](https://wiki.alliedmods.net/SourcePawn_Transitional_Syntax#Methodmaps).
-
-With the help of Dynamic you can create simple to use dynamic structures that look and feel like object orientated classes.
-
 ### The Dynamic Package
 * [[0.0.1] Download and Installation](https://github.com/ntoxin66/Dynamic/wiki/%5B0.0.1%5D-Download-&-Installation)
 * [[0.0.2] Scripting \ File Structure](https://github.com/ntoxin66/Dynamic/wiki/%5B0.0.2%5D-Scripting-%5C-File-Structure)
