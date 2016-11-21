@@ -4,6 +4,9 @@ Dynamic is a [Sourcemod](http://www.sourcemod.net/) plugin which enables third p
 
 With the help of Dynamic you can create simple to use dynamic structures that look and feel like object orientated classes.
 
+### The Dynamic Package
+* [[0.0.1] The Dynamic Package
+
 ### The Basics
 * [[1.0.0] The Dynamic Lifecycle](https://github.com/ntoxin66/Dynamic/wiki/%5B1.0.0%5D-The-Dynamic-Lifecycle)
 * [[1.0.1] Accessing Members](https://github.com/ntoxin66/Dynamic/wiki/%5B1.0.1%5D-Accessing-Members)
