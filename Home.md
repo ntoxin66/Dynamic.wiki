@@ -14,11 +14,11 @@ You can then extend and inherit Dynamic Methodmaps to build complex namespaces. 
 * [[1.0.2] Type Conversion](https://github.com/ntoxin66/Dynamic/wiki/%5B1.0.2%5D-Type-Conversion)
 * [[1.0.3] Sharing Dynamic objects with multiple plugins](https://github.com/ntoxin66/Dynamic/wiki/%5B1.0.3%5D-Sharing-Dynamic-objects-with-multiple-plugins)
 * [[1.0.4] Static Setting Objects](https://github.com/ntoxin66/Dynamic/wiki/%5B1.0.4%5D-Static-Setting-Objects)
-Hooking Member Changes
-Iterating Members
-Sorting Members
-Using Flat Configs
-Using KeyValues
+* Hooking Member Changes
+* Iterating Members
+* Sorting Members
+* Using Flat Configs
+* Using KeyValues
 
 ### Dynamic Structures
 * [[2.0.0] A Basic Methodmap](https://github.com/ntoxin66/Dynamic/wiki/%5B2.0.0%5D-A-basic-methodmap)
