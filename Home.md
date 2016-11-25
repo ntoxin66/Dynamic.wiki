@@ -18,7 +18,7 @@ You can then extend and inherit Dynamic Methodmaps to build complex namespaces. 
 * [1.0.6] Iterating Members
 * [1.0.7] Sorting Members
 * [1.0.8] Using FlatConfigs
-* [1.0.9] Using KeyValues
+* [[1.0.9] Using KeyValues](https://github.com/ntoxin66/Dynamic/wiki/%5B1.0.9%5D-Using-KeyValues)
 
 ### Dynamic Structures
 * [[2.0.0] A Basic Methodmap](https://github.com/ntoxin66/Dynamic/wiki/%5B2.0.0%5D-A-basic-methodmap)
