@@ -16,4 +16,12 @@ The above input "someString123" will truncate to "someString".
 
 To resolve this limitation you should always parse the length paramater through any of the SetString functions on the first setter.
 
-Below are the string setters from Dynamics... train ride to work finished... try again later lol
+Below are the string setters from Dynamics... 
+
+```
+
+public DynamicOffset SetString(const char[] membername, const char[] value, int length=0)
+public void SetStringByOffset(const DynamicOffset offset, const char[] value, int length=0)
+public int PushString(const char[] value, int length=0, const char[] name="")
+```
+train ride to work finished... try again later lol
