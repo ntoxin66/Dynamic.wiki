@@ -23,5 +23,8 @@ Below are the string setters from Dynamics...
 public DynamicOffset SetString(const char[] membername, const char[] value, int length=0)
 public void SetStringByOffset(const DynamicOffset offset, const char[] value, int length=0)
 public int PushString(const char[] value, int length=0, const char[] name="")
+
 ```
-train ride to work finished... try again later lol
+
+
+Page still under construction
