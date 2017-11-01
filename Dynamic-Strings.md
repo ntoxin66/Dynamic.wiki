@@ -25,11 +25,13 @@ public int PushString(const char[] value, int length=0, const char[] name="")
 
 ```
 
-You might notice each of them has a length parameter. When this parameter is 0 the length is defined by the length of the value parameter string. When the length parameter is set the string length is set according to the parameter.
+You might notice each of them has a length parameter. When this parameter is 0 the length is defined by the length of the value parameter. When the length parameter is set the string length is set according to the parameters value.
 
 ```
 Dynamic object as Dynamic();
 object.SetString("someString", "someValue", 128);
 ```
+
+The above sets the members length to 128 which allows strings up to 128 charictors long before truncation occurs.
 
 Page still under construction
