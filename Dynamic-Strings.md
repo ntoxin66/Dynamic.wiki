@@ -2,17 +2,17 @@ Dynamic isn't so dynamic when it comes to strings. The first time a string membe
 
 ```
 Dynamic object as Dynamic();
-object.SetString("someString");
+object.SetString("someString", "someValue");
 ```
 
 The above example sets the members length to 9. As a consiquence the members length is unable to change. Any further calls to set this member with
  a length larger than 9 will have the input truncated.
 
 ```
-object.SetString("someString123");
+object.SetString("someString", "someValue123");
 ```
 
-The above input "someString123" will truncate to "someString".
+The above value "someValue123" will truncate to "someValue".
 
 To resolve this limitation you should always parse the length paramater through any of the SetString functions on the first setter.
 
@@ -26,5 +26,11 @@ public int PushString(const char[] value, int length=0, const char[] name="")
 
 ```
 
+You might notice each of them has a length parameter. When this parameter is 0 the length is defined by the length of the value parameter string. When the length parameter is set the string length is set according to the parameter.
+
+```
+Dynamic object as Dynamic();
+object.SetString("someString", "someValue", 128);
+```
 
 Page still under construction
