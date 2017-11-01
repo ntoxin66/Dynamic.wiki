@@ -15,7 +15,7 @@ The above value "someValue123" will truncate to "someValue".
 
 To resolve this limitation you should always parse the length paramater through any of the SetString functions on the first setter.
 
-Below are the string setters from Dynamics methodmap.
+Below are the string setters from Dynamic's methodmap.
 
 ```
 
