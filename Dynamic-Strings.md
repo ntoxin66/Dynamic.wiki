@@ -5,8 +5,7 @@ Dynamic object as Dynamic();
 object.SetString("someString", "someValue");
 ```
 
-The above example sets the members length to 9. As a consiquence the members length is unable to change. Any further calls to set this member with
- a length larger than 9 will have the input truncated.
+The above example sets the members length to 9. As a consiquence the members length is unable to change. Any further calls to set this member with a length larger than 9 will have the value truncated.
 
 ```
 object.SetString("someString", "someValue123");
